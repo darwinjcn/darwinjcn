@@ -216,6 +216,15 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>🛰️ <a href="https://github.com/darwinjcn/apigcs-mongodb-nosql">apigcs-mongodb-nosql</a></h3>
+      <p>API y base de datos NoSQL MongoDB para gestión de contingencias satelitales. Implementación de operadores avanzados de consulta, agregación y filtrado de datos.</p>
+      <p>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/darwinjcn/powerbi-proyectos">powerbi-proyectos</a></h3>
       <p>Diseño de dashboards interactivos para análisis financiero, expansión retail y control de flota logística, incluyendo transformación ETL y modelado en estrella.</p>
       <p>
@@ -224,6 +233,8 @@
         <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>⛽ <a href="https://github.com/darwinjcn/sistema-gestion-combustible">sistema-gestion-combustible</a></h3>
       <p>Aplicación cliente-servidor con API RESTful y autenticación JWT para la gestión y control de combustible con documentación UML.</p>
@@ -233,8 +244,6 @@
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📱 <a href="https://github.com/darwinjcn/crypto-monitor">crypto-monitor</a></h3>
       <p>Plataforma de monitoreo de criptoactivos en tiempo real. Implementación de Web Workers para optimización del rendimiento y manejo de concurrencia.</p>
@@ -243,6 +252,8 @@
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧪 <a href="https://github.com/darwinjcn/node-express-typescript-logic">node-express-typescript-logic</a></h3>
       <p>Backend con enrutamiento dinámico, tipado estricto y arquitectura dockerizada. Laboratorio técnico sobre API REST.</p>
@@ -252,8 +263,6 @@
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/darwinjcn/proyecto-web-php-bootstrap-javascript">proyecto-web-php-bootstrap-javascript</a></h3>
       <p>Sistema web full-stack con autenticación y CRUD de productos. Validaciones en tiempo real y persistencia en JSON.</p>
@@ -263,6 +272,8 @@
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🐍 <a href="https://github.com/darwinjcn/crud-python-sqlite">crud-python-sqlite</a></h3>
       <p>Sistema CRUD robusto para gestión de usuarios. Operaciones Create, Read, Update y Delete con Python nativo y SQLite3.</p>
@@ -271,8 +282,6 @@
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/darwinjcn/excel-proyectos">excel-proyectos</a></h3>
       <p>Colección de proyectos de análisis de datos, KPIs e inteligencia de negocios con dashboards interactivos y segmentadores.</p>
@@ -281,6 +290,8 @@
         <img src="https://img.shields.io/badge/Data-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🤝 <a href="https://github.com/darwinjcn/sql-ong-ayuda-accion">sql-ong-ayuda-accion</a></h3>
       <p>Base de datos SQL para ONG "Ayuda en Acción". Gestión de proyectos de desarrollo y ayuda humanitaria.</p>
@@ -289,8 +300,6 @@
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🏥 <a href="https://github.com/darwinjcn/sistema_salud">sistema_salud</a></h3>
       <p>Plataforma para gestión digital de citas médicas y control de acceso por roles (RBAC) desarrollada para CANTV.</p>
@@ -299,6 +308,8 @@
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🎮 <a href="https://github.com/darwinjcn/tic-tac-toe">tic-tac-toe</a></h3>
       <p>Juego clásico de "Tres en Raya" en consola. Validación robusta de entradas, lógica de victoria y oponente aleatorio.</p>
@@ -307,8 +318,6 @@
         <img src="https://img.shields.io/badge/CLI-000000?style=flat-square&logo=terminal&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🐧 <a href="https://github.com/darwinjcn/linux-terminal-guide">linux-terminal-guide</a></h3>
       <p>Guía interactiva de los 10 comandos esenciales de Linux para Ingenieros en Informática.</p>
@@ -318,6 +327,8 @@
         <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📱 <a href="https://github.com/darwinjcn/mi-app-ionic-app">mi-app-ionic-app</a></h3>
       <p>Aplicación móvil multiplataforma con menú lateral y navegación estructurada.</p>
@@ -325,6 +336,15 @@
         <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" />
         <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 <a href="https://github.com/darwinjcn/nexus-bass-caja-pandora">nexus-bass-caja-pandora</a></h3>
+      <p>Orquestador de base de datos y motor de API Mocking 100% en el cliente (BaaS PoC). Gestiona esquemas, autenticación y endpoints REST simulados usando React y localStorage.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
       </p>
     </td>
   </tr>
