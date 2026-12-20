@@ -9,10 +9,10 @@
     </a>
   </div>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=28&duration=3000&pause=1000&color=a3e635&center=true&vCenter=true&width=600&lines=Hola,+soy+Darwin+Colmenares;Ingeniero+Informático+%26+Data+Analyst;Desarrollador+Full-Stack+%2B+IA" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=28&duration=3000&pause=1000&color=a3e635&center=true&vCenter=true&width=600&lines=Hola,+soy+Darwin+Colmenares;TSU+en+Informática+%26+Data+Analyst;Desarrollador+Full-Stack+%2B+IA" alt="Typing Animation" />
   
   <p style="font-size: 1.05rem; max-width: 750px; margin: 1rem auto 0.25rem auto; color: #8b949e; line-height: 1.6; text-align: justify;">
-    <strong>Ingeniero Informático</strong> y <strong>Desarrollador Full-Stack</strong> especializado en soluciones de Datos e Inteligencia Artificial. Con más de <strong>5 años de experiencia</strong> en Retail, Banca y Logística, diseño arquitecturas cliente-servidor, APIs RESTful y pipelines ETL robustos.
+    <strong>Técnico Superior Universitario en Informática</strong> (Ingeniería en curso) y <strong>Desarrollador Full-Stack</strong> especializado en soluciones de Datos e Inteligencia Artificial. Con más de <strong>5 años de experiencia</strong> en Retail, Banca y Logística, diseño arquitecturas cliente-servidor, APIs RESTful y pipelines ETL robustos.
   </p>
   
   <p style="font-size: 1.05rem; max-width: 750px; margin: 0 auto 1rem auto; color: #8b949e; line-height: 1.6; text-align: justify;">
